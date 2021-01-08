@@ -16,4 +16,6 @@ When the King woke up the next morning, it took a while for the King to find out
 
 It is understandable that the King reacted like that. We all would probably do so. But the Kings Mormor (His Danish grandmother) didn't accept swearing in the castle and washed the Kings mouth. To do so, she did not use normal soap from the supermarket around the corner. But the Mormor used the soap she loves the most. Which is an African black soap made by Marseillian soapmakers, scented with the finest French lavender. 
 
-To make that embarassing (for the King) story short: The Mormor used so much soap, that the King started to blow boubbles, whenever He opened His mouth?
+To make that embarrassing (for the King) story short: The Mormor used so much soap, that the King started to make bubbles, whenever He opened His mouth.
+
+And this is how the King then started to chase after the Pig Hanchō. Instead of wielding His Hammer, he blows bubbles.
