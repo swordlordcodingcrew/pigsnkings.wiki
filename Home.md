@@ -1,5 +1,3 @@
-Not much to be seen here (could change).
-
 ## The Game
 * [Story](Story) - On why the King chases after the Pig hanchō.
 * [Mechanics](Mechanics) - How things work in the game. What are potions, how to shoot and such.
