@@ -1,0 +1,1 @@
+Documentation for SwordLord's Pigs and Kings game for the 32blit. Copyright 2020-21 by SwordLord - the coding crew.
