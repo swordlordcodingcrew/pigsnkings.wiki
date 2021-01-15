@@ -1,6 +1,8 @@
 # Characters
 PigsnKings contains these characters:
 
+(See also [Specs](Specs))
+
 | Working name | Short description      | png-file |
 |--------------|------------------------|----------|
 | **Main character:** |
