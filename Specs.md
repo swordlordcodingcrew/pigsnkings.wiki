@@ -17,4 +17,10 @@ __gfx.yml, code:__ the name in the gfx.yml and thus in the code.
 
 ## Sprite types
 
+## Zone layer
+
+## Waypoint layer
+
+
+
 
