@@ -15,3 +15,6 @@ __gfx.yml, code:__ the name in the gfx.yml and thus in the code.
 | pig.aseprite    | pig.png    | gfx_pig      | normal_pig<br> better_pig<br> hiding_pig     | gfx_pig     |
 | _TBD_    | _TBD_    | _TBD_      | shooting pig<br> grenade pig<br> flying pig     | _TBD_     |
 
+## Sprite types
+
+
